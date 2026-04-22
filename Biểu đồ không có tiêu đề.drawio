@@ -1,0 +1,89 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36">
+  <diagram name="Trang-1" id="m69mPh3cpmSjlxFWJ0py">
+    <mxGraphModel dx="1030" dy="561" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-21" edge="1" parent="1" source="tdloPTLo6RPHDuLvRUAJ-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="tdloPTLo6RPHDuLvRUAJ-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Book" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-22" edge="1" parent="1" source="tdloPTLo6RPHDuLvRUAJ-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-23" connectable="0" parent="tdloPTLo6RPHDuLvRUAJ-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="N" vertex="1">
+          <mxGeometry relative="1" x="0.5733" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-24" connectable="0" parent="tdloPTLo6RPHDuLvRUAJ-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.4933" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Authors" vertex="1">
+          <mxGeometry height="60" width="120" x="450" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-11" edge="1" parent="1" source="tdloPTLo6RPHDuLvRUAJ-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="tdloPTLo6RPHDuLvRUAJ-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;u&gt;id sách&lt;/u&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="120" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Tiêu đề" vertex="1">
+          <mxGeometry height="80" width="120" x="40" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Năm xuất bản" vertex="1">
+          <mxGeometry height="80" width="120" x="30" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-18" edge="1" parent="1" source="tdloPTLo6RPHDuLvRUAJ-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="tdloPTLo6RPHDuLvRUAJ-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&lt;u&gt;id tác giả&lt;/u&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="630" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Tên tác giả" vertex="1">
+          <mxGeometry height="80" width="120" x="640" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-16" edge="1" parent="1" source="tdloPTLo6RPHDuLvRUAJ-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="tdloPTLo6RPHDuLvRUAJ-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Năm sinh" vertex="1">
+          <mxGeometry height="80" width="120" x="590" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-14" edge="1" parent="1" source="tdloPTLo6RPHDuLvRUAJ-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="tdloPTLo6RPHDuLvRUAJ-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="thể loại" vertex="1">
+          <mxGeometry height="80" width="120" x="130" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-15" edge="1" parent="1" source="tdloPTLo6RPHDuLvRUAJ-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="tdloPTLo6RPHDuLvRUAJ-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="tiểu sử" vertex="1">
+          <mxGeometry height="80" width="120" x="480" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-12" edge="1" parent="1" source="tdloPTLo6RPHDuLvRUAJ-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.103;entryY=0.06;entryDx=0;entryDy=0;entryPerimeter=0;" target="tdloPTLo6RPHDuLvRUAJ-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-13" edge="1" parent="1" source="tdloPTLo6RPHDuLvRUAJ-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.17;entryY=1.02;entryDx=0;entryDy=0;entryPerimeter=0;" target="tdloPTLo6RPHDuLvRUAJ-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-17" edge="1" parent="1" source="tdloPTLo6RPHDuLvRUAJ-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.887;entryY=0.02;entryDx=0;entryDy=0;entryPerimeter=0;" target="tdloPTLo6RPHDuLvRUAJ-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tdloPTLo6RPHDuLvRUAJ-25" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Viết&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="66" x="340" y="195" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
